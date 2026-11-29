@@ -1,0 +1,6 @@
+.venv
+.ipynb_checkpoints
+trace.json
+*.onnx
+*.onnx.data
+onnx_*.md
